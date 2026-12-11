@@ -14,4 +14,4 @@ This repo uses **uv** for Python deps and venv management.
 - Do NOT use `python -m venv` or `source .venv/bin/activate`
 
 Project type: 2  
-Project root: /Users/mikkel/Dev/projects/mikkelgulliksen
+Project root: /Users/mikkel/Code/mikkelgulliksen
